@@ -4,7 +4,7 @@ go 1.27.3
 
 require (
 	github.com/coredns/coredns v1.15.0
-	github.com/k8s-gateway/k8s_gateway v1.11.0
+	github.com/k8s-gateway/k8s_gateway v1.12.0
 	github.com/relekang/coredns-blocklist v1.13.7
 )
 
